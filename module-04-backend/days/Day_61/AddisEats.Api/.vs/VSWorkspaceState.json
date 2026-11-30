@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Configuration",
+    "\\Controllers",
+    "\\Services",
+    "\\Services\\AuthServices",
+    "\\Services\\UserServices"
+  ],
+  "SelectedNode": "\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}
