@@ -1,0 +1,19 @@
+﻿using System.Security.Claims;
+using Microsoft.AspNetCore.Autorization;
+using Microsoft.AspNetCore.Autorization.Infrastructure;
+using AddisEats.Api.Models;
+
+namespace AddisEats.Api.Autorization;
+
+public class OrderOwnerHandler : AuthorizationHandler<OprationAuthorizationRequirement, Order>
+{
+    protected override Task HandleRequirementAsync(AuthorizationHandlerContext context, OperationAutorizationRequirement requirement, Order order) 
+    {
+        var userId = context.User.FindFirstValue(ClaimTypes.NameIdentifier);
+        if(context.User.IsInRole("Customer") && order.CustomerId.ToString() == userId)
+        {
+            context.Succeed(requirement);
+        }
+        return Task.CompletedTask;
+    }
+}

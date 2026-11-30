@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Autorization",
+    "\\Configuration",
+    "\\Controllers",
+    "\\Models",
+    "\\Services",
+    "\\Services\\AuthServices",
+    "\\Services\\OrderServices",
+    "\\Services\\UserServices"
+  ],
+  "SelectedNode": "\\Autorization\\OrderOperations.cs",
+  "PreviewInSolutionExplorer": false
+}
