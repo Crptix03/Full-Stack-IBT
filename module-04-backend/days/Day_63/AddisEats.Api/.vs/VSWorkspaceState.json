@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\Middelware",
+    "\\Services\\OrderServices",
+    "\\Services\\RestaurantServices",
+    "\\Services\\UserServices"
+  ],
+  "SelectedNode": "\\appsettings.json",
+  "PreviewInSolutionExplorer": false
+}
