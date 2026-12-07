@@ -1,0 +1,11 @@
+﻿ORDER CONFIRMED
+
+Dear {{CustomerName}},
+
+Your order with order number {{OrderReference}} has been confirmed. We are currently preparing your order and will notify you once it is ready for delivery.
+
+Total Amount: {{TotalAmount}}
+
+Order Time: {{OrderTime}}
+
+Thank you for choosing AddisEats. We appreciate your business and look forward to serving you again.
