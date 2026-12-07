@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Services\\HubNotificationsServices\\OrderNotifier.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\HubNotificationsServices\\OrderNotifier.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\AddisEats.Api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Services\\OrderServices\\IOrderService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\OrderServices\\IOrderService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Services\\OrderServices\\OrderServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\OrderServices\\OrderServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Controllers\\OrderController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\OrderController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Hubs\\OrderHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Hubs\\OrderHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Controllers\\RestaurantController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\RestaurantController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1414,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Services\\OrderServices\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Services\\OrderServices\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Services\\OrderServices\\IOrderService.cs",
+              "RelativeToolTip": "Services\\OrderServices\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T19:35:31.788Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T19:29:35.068Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderServices.cs",
+              "DocumentMoniker": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Services\\OrderServices\\OrderServices.cs",
+              "RelativeDocumentMoniker": "Services\\OrderServices\\OrderServices.cs",
+              "ToolTip": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Services\\OrderServices\\OrderServices.cs",
+              "RelativeToolTip": "Services\\OrderServices\\OrderServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T19:29:10.801Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderNotifier.cs",
+              "DocumentMoniker": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Services\\HubNotificationsServices\\OrderNotifier.cs",
+              "RelativeDocumentMoniker": "Services\\HubNotificationsServices\\OrderNotifier.cs",
+              "ToolTip": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Services\\HubNotificationsServices\\OrderNotifier.cs",
+              "RelativeToolTip": "Services\\HubNotificationsServices\\OrderNotifier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T19:24:23.09Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T19:19:31.46Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderHub.cs",
+              "DocumentMoniker": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Hubs\\OrderHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\OrderHub.cs",
+              "ToolTip": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Hubs\\OrderHub.cs",
+              "RelativeToolTip": "Hubs\\OrderHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T19:16:26.654Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddisEats.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\AddisEats.Api.csproj",
+              "RelativeDocumentMoniker": "AddisEats.Api.csproj",
+              "ToolTip": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\AddisEats.Api.csproj",
+              "RelativeToolTip": "AddisEats.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-07T19:14:42.38Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAADwv1gAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T19:10:55.326Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RestaurantController.cs",
+              "DocumentMoniker": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Controllers\\RestaurantController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RestaurantController.cs",
+              "ToolTip": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.Api\\Controllers\\RestaurantController.cs",
+              "RelativeToolTip": "Controllers\\RestaurantController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T19:10:08.35Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1327,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 481,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

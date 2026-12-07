@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "lE25zQY2D60=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\horen\\Documents\\IBT\\sq2-horenus-dessalegn\\module-04-backend\\days\\Day_66\\AddisEats.SignalRTest\\AddisEats.SignalRTest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\horen\\.nuget\\packages\\microsoft.aspnetcore.connections.abstractions\\11.0.0\\microsoft.aspnetcore.connections.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\horen\\.nuget\\packages\\microsoft.aspnetcore.http.connections.client\\11.0.0\\microsoft.aspnetcore.http.connections.client.11.0.0.nupkg.sha512",
+    "C:\\Users\\horen\\.nuget\\packages\\microsoft.aspnetcore.http.connections.common\\11.0.0\\microsoft.aspnetcore.http.connections.common.11.0.0.nupkg.sha512",
+    "C:\\Users\\horen\\.nuget\\packages\\microsoft.aspnetcore.signalr.client\\11.0.0\\microsoft.aspnetcore.signalr.client.11.0.0.nupkg.sha512",
+    "C:\\Users\\horen\\.nuget\\packages\\microsoft.aspnetcore.signalr.client.core\\11.0.0\\microsoft.aspnetcore.signalr.client.core.11.0.0.nupkg.sha512",
+    "C:\\Users\\horen\\.nuget\\packages\\microsoft.aspnetcore.signalr.common\\11.0.0\\microsoft.aspnetcore.signalr.common.11.0.0.nupkg.sha512",
+    "C:\\Users\\horen\\.nuget\\packages\\microsoft.aspnetcore.signalr.protocols.json\\11.0.0\\microsoft.aspnetcore.signalr.protocols.json.11.0.0.nupkg.sha512",
+    "C:\\Users\\horen\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.0\\microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512",
+    "C:\\Users\\horen\\.nuget\\packages\\microsoft.extensions.features\\11.0.0\\microsoft.extensions.features.11.0.0.nupkg.sha512",
+    "C:\\Users\\horen\\.nuget\\packages\\microsoft.extensions.logging\\11.0.0\\microsoft.extensions.logging.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
