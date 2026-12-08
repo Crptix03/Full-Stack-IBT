@@ -1,0 +1,9 @@
+﻿using Microsoft.AspNetCore.Autorization.Infrastructure;
+
+public static class OrderOperations
+{
+	public static readonly OprationAutorizationRequirement Read = new()
+	{
+		Name = nameof(Read)
+	};
+}
