@@ -1,0 +1,7 @@
+﻿namespace AddisEats.Api.Models.Notifications;
+
+public record QueuedEmail
+(
+	string To,
+	EmailMessage Message
+);
