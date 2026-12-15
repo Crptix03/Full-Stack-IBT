@@ -1,0 +1,22 @@
+$kind: http-request
+url: "{{baseUrl}}api/v1/auth/login"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"phone\": \"0911234567\",\r
+
+    \  \"password\": \"Addis@123\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: |-
+      var body = pm.response.json();
+
+      pm.test("Login Returns Success 200", () => {pm.response.to.have.status(200);} )
+
+      pm.environment.set("accessToken", body.accessToken);
+    language: text/javascript
+order: 1000

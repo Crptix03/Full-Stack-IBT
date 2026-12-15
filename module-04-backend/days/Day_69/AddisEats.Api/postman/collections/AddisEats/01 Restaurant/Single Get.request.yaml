@@ -1,0 +1,26 @@
+$kind: http-request
+url: "{{baseUrl}}api/v1/Restaurant/99"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{accessToken}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("Status code is 200", () => {pm.response.to.have.status(200);});
+
+      pm.test("Correct Restaurant", () => {
+          pm.expect(pm.response.json().id).to.eql(11);
+          pm.expect(pm.response.json().name).to.be.a("string");
+      });
+
+      pm.test("Owner Address is secured", () => {
+          pm.expect(pm.response.json()).to.not.have.property("ownerAddress")
+      })
+
+      pm.test("Returns Not Found", () => {
+          pm.expect(pm.response.code).to.equal(404)
+      })
+    language: text/javascript
+order: 3000
