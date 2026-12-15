@@ -1,0 +1,12 @@
+# Use this workspace to collaborate
+workspace:
+  id: af12d773-f1b3-4c30-8f9a-b68efd72f23c
+
+localResources:
+  specs:
+    - ../bin - Copy/Debug/net11.0/docs/openapi.json
+    - ../bin - Copy/verify/docs/openapi.json
+    - ../bin/Debug/net11.0/bin - Copy/Debug/net11.0/docs/openapi.json
+    - ../bin/Debug/net11.0/bin - Copy/verify/docs/openapi.json
+    - ../bin/Debug/net11.0/docs/openapi.json
+    - ../docs/openapi.json

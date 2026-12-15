@@ -1,0 +1,45 @@
+$kind: http-request
+url: "{{baseUrl}}api/v1/Restaurant"
+method: GET
+scripts:
+  - type: afterResponse
+    code: |-
+      const schema = {
+          type: "object",
+
+          required: ["data", "totalCount", "page", "pageSize"],
+
+          properties: {
+              data: {
+                  type: "array",
+
+                  items: {
+                      type: "object",
+
+                      required: ["id", "name", "address", "phone", "isActive"],
+
+                      properties: {
+                          id: {type: "integer" },
+                          name: { type: "string", minLength: 1 },
+                          address: { type: "string", minLength: 1 },
+                          phone: { type: "string", minLength: 1 },
+                          isActive: { type: "boolean" }
+                      },
+
+                      additionalProperties: false
+                  }
+              },
+              
+              totalCount: {type : "integer"},
+              page: {type: "integer"},
+              pageSize: {type: "integer"}
+          },
+          
+          additionalProperties: false
+      };  
+
+      pm.test("Match the restaurant list schema", () => {
+          pm.response.to.have.jsonSchema(schema);
+      });
+    language: text/javascript
+order: 1000
